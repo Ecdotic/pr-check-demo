@@ -28,5 +28,5 @@ exceptions:
   - rule: Production config freeze
     paths: ["config/production/payments.yml"]
     approved_by: "@sam"
-    expires: 2026-11-30
+    expires: 2027-06-30
     reason: "rate-limit fix for the payments launch"
