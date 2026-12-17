@@ -1,3 +1,3 @@
 #!/bin/sh
 set -eu
-echo "Deploying payments $1"
+for i in 1 2 3; do echo "Deploying payments $1 (attempt $i)" && break; done
