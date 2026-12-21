@@ -1,6 +1,6 @@
 # Ecdotic PR Check: live demo
 
-A sample payments repo with [Ecdotic PR Check](https://github.com/ecdotic/pr-check) installed. Each open pull request shows a real check result. Open one and look at the **Ecdotic PR Check** check.
+A sample payments repo with [Ecdotic PR Check](https://github.com/ecdotic/pr-check) installed. Each open pull request shows a real check result from the Action. Open one and look at the **Ecdotic PR Check** check.
 
 | Pull request | What it shows |
 |---|---|
